@@ -1,5 +1,5 @@
 > [!NOTE]
-> If you're looking for an update for 2.209, it likely won't come anytime soon. My GPU broke back in June and I am unsure if I would be able to run Geometry Dash to test my mods. As such, I have no motivation to work on this at the moment. I apologize for the inconvenience
+> This is an unofficial 2.2091 port of (https://github.com/Khronophobia/Inputs-Viewer). all credits go to 
 
 # Inputs Viewer
 
