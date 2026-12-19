@@ -1,5 +1,5 @@
 > [!NOTE]
-> This is an unofficial 2.2091 port of (https://github.com/Khronophobia/Inputs-Viewer). all credits go to 
+> This is an unofficial 2.2091 port of [Inputs Viewer](https://github.com/Khronophobia/Inputs-Viewer). All credits go to Khronophobia. I will take this down if Khronophobia Updates the original Inputs viewer mod
 
 # Inputs Viewer
 
