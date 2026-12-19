@@ -1,5 +1,5 @@
 > [!NOTE]
-> This is an unofficial 2.2091 port of [Inputs Viewer]([https://github.com/PizzaLovers007/AdofaiTweaks](https://github.com/Khronophobia/Inputs-Viewer)), modified on December 19, 2026 for Geode 6. All credits go to Khronophobia. Licensed under GPL-3.0. I will take this down if Khronophobia updates the original Inputs Viewer mod
+> This is an unofficial 2.2091 port of [Inputs Viewer](https://github.com/PizzaLovers007/AdofaiTweaks](https://github.com/Khronophobia/Inputs-Viewer), modified on December 19, 2026 for Geode 6. All credits go to Khronophobia. Licensed under GPL-3.0. I will take this down if Khronophobia updates the original Inputs Viewer mod
 
 # Inputs Viewer
 
